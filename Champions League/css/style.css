@@ -1,0 +1,15 @@
+body{
+background: linear-gradient(black, blue); /* Fondo degradado de negro a azul */
+color:white; /* Texto en color blanco */
+}
+
+table{
+border-radius:10px; /* Bordes redondeados */
+overflow:hidden; /* Oculta contenido que sobresale */
+}
+
+select {
+    background-color: #dcdcdc !important; /* Color de fondo gris claro */
+    border-radius: 10px; /* Bordes redondeados */
+    height: 50px; /* Altura del select */
+}
